@@ -1,0 +1,2 @@
+# pythonproject
+diwali sales data
